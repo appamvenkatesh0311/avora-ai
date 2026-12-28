@@ -1,0 +1,1 @@
+{"author":"Appam Venkatesh","description":"AvoraAI — plug-and-play multilingual AI voice call agent for any business. No language barriers, simple setup, high quality on every call.","homepage":"https://appam-venkatesh.netlify.app/","name":"avora-ai","private":true,"scripts":{"check-widget":"node --check widget/avora-widget.js"},"version":"0.1.0"}
